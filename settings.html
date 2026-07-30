@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings - Income & Expense Manager</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside id="sidebar"></aside>
+  <div class="main-area">
+    <header id="topbar"></header>
+    <main id="page-content">
+
+      <div class="card" style="max-width:680px;">
+        <div class="card-header"><h3>Appearance</h3></div>
+        <p class="text-muted" style="margin:-8px 0 14px; font-size:13.5px;">Choose how the app looks on this device. Saved to this browser.</p>
+        <div style="display:flex; gap:10px;">
+          <button class="btn btn-ghost" id="lightBtn"><i class="bi bi-sun"></i> Light</button>
+          <button class="btn btn-ghost" id="darkBtn"><i class="bi bi-moon-stars"></i> Dark</button>
+        </div>
+      </div>
+
+      <div class="card" id="adminSettingsCard" style="max-width:680px; display:none;">
+        <div class="card-header"><h3>System Settings</h3></div>
+        <form id="settingsForm">
+          <div class="form-grid">
+            <div class="form-group full"><label>System Name</label><input type="text" id="sSystemName"></div>
+            <div class="form-group"><label>Currency Symbol</label><input type="text" id="sCurrency" placeholder="$"></div>
+            <div class="form-group"><label>Company Name</label><input type="text" id="sCompanyName"></div>
+            <div class="form-group"><label>Date Format</label><input type="text" id="sDateFormat" placeholder="YYYY-MM-DD"></div>
+            <div class="form-group"><label>Timezone</label><input type="text" id="sTimezone" placeholder="e.g. Asia/Phnom_Penh"></div>
+            <div class="form-group full"><label>Logo URL</label><input type="text" id="sLogo" placeholder="https://..."></div>
+          </div>
+          <button type="submit" class="btn btn-accent" id="settingsSaveBtn"><i class="bi bi-check2"></i> Save Settings</button>
+        </form>
+      </div>
+
+      <div class="card" id="demoDataCard" style="max-width:680px; display:none;">
+        <div class="card-header"><h3>Sample Data</h3></div>
+        <p class="text-muted" style="margin:-8px 0 14px; font-size:13.5px;">Generate demo income/expense records (tagged [DEMO]) to explore the system, or use this before showing the app to others.</p>
+        <button class="btn btn-ghost" id="seedBtn"><i class="bi bi-magic"></i> Generate Sample Data</button>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>
